@@ -1,6 +1,6 @@
 ### Hi, I'm Gent
 
-I'm a BI and marketing analytics analyst. I make sure the number in the meeting is the right one.
+I'm a BI and marketing analytics analyst with over 4 years of experience.
 
 Most of my work is SQL, Power BI and Tableau, plus Python for the parts that shouldn't be done by hand.
 
