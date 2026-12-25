@@ -1,6 +1,6 @@
 ### Hi, I'm Gent
 
-I'm a BI and marketing analyst with over 4 years of experience, mostly in SQL, Power BI and Tableau. I like tracking down why a number looks wrong and building reports people can rely on.
+I'm a Data and business analyst with over 4 years of experience, mostly in SQL, Power BI and Tableau.
 
 Lately I've been building with AI and testing how well it holds up. These are two of those projects.
 
