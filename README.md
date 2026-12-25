@@ -11,4 +11,6 @@ Lately I've been building with AI and testing how well it holds up. These are tw
 
 **Tools:** SQL (PostgreSQL, MySQL), Power BI (DAX, row-level security), Tableau, Python (pandas), GA4, Power Automate
 
+**Hobby building:** I also make small tools for my own use and share some of them at [gentdevs](https://github.com/gentdevs).
+
 More of my work is on [my portfolio](https://gentdika.netlify.app).
